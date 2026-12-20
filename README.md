@@ -19,9 +19,13 @@ Save the settings and click Yes to flash the card.
 # Part 2: Boot and Connect Over Ethernet
 
 Insert the flashed microSD card into the Raspberry Pi 4.
+
 Plug an Ethernet cable from your router or switch into the Pi.
+
 Plug in the USB-C power supply. Wait 60–90 seconds for the first boot to finish.
+
 Open a terminal on your computer (Command Prompt/PowerShell on Windows, Terminal on Mac/Linux) and connect:
+
 'ssh pi@x.x.x.x'    (replace x.x.x.x with the Raspberry Pi's IP address or hostname).
 Type yes when asked about the host fingerprint, then enter your password.
 
