@@ -83,20 +83,33 @@ Create the service file:
 Paste the configuration below (change pi if you chose a different username):
 
 `[Unit]`
+
 `Description=Ping Monitor GPIO Service`
+
 `After=network-online.target`
+
 `Wants=network-online.target`
 
+
 `[Service]`
+
 `Type=simple`
+
 `User=pi`
+
 `Group=pi`
+
 `WorkingDirectory=/home/pi/ping_monitor`
+
 `ExecStart=/usr/bin/python3 -u /home/pi/ping_monitor/ping_monitor.py`
+
 `Restart=always`
+
 `RestartSec=5`
 
+
 `[Install]`
+
 `WantedBy=multi-user.target`
 
 Save and exit (Ctrl+O, Enter, Ctrl+X).
