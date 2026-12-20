@@ -47,9 +47,13 @@ Create config.txt:
 Paste in the following settings, then press Ctrl+O, Enter, Ctrl+X to save and exit:
 
 `target_IP=8.8.8.8`
+
 `online_ping_rate=10` 
+
 `allowed_ping_delay=500`
+
 `offline_ping_rate=2`
+
 `BCM_pin=17`
 
 You can also download and copy the config.txt file located in this repository.
