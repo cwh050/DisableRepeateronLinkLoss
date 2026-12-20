@@ -117,7 +117,9 @@ Save and exit (Ctrl+O, Enter, Ctrl+X).
 Reload, enable, and start the service:
 
 `sudo systemctl daemon-reload`
+
 `sudo systemctl enable ping-monitor.service`
+
 `sudo systemctl start ping-monitor.service`
 
 Confirm it is running without errors:
