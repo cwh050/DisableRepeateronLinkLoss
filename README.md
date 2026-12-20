@@ -1,7 +1,9 @@
 # Part 1: Prepare the microSD Card on a desktop computer
 
 Download and install Raspberry Pi Imager on your computer.
+
 Insert a microSD card into the computer and open Raspberry Pi Imager.
+
 Choose your settings:
 - Device: Raspberry Pi 4
 - Operating System: Raspberry Pi OS (other) → Raspberry Pi OS Lite (64-bit)
