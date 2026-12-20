@@ -126,5 +126,7 @@ SSH back in and watch the live log:
 'journalctl -u ping-monitor.service -f'
 
 Simulate an outage by disconnecting the IP link and wait 'online_ping' seconds.
+
 You should see the log print offline! Setting BCM 17 HIGH. The repeater will reboot and become disabled.
+
 Reconnect the IP link and wait 'online_ping' seconds. The repeater will reboot and become enabled once more.
