@@ -1,4 +1,6 @@
-# Part 1: Prepare the microSD Card on a desktop computer
+# Installation Instructions
+
+## Part 1: Prepare the microSD Card on a desktop computer
 
 Download and install Raspberry Pi Imager on your computer.
 
@@ -16,7 +18,7 @@ Click Next and choose Edit Settings (OS Customization):
 
 Save the settings and click Yes to flash the card.
 
-# Part 2: Boot and Connect Over Ethernet
+## Part 2: Boot and Connect Over Ethernet
 
 Insert the flashed microSD card into the Raspberry Pi 4.
 
@@ -30,7 +32,7 @@ Open a terminal on your computer (Command Prompt/PowerShell on Windows, Terminal
 
 Type yes when asked about the host fingerprint, then enter your password.
 
-# Part 3: Set Up the Project Files
+## Part 3: Set Up the Project Files
 
 Update the system and ensure gpiozero is installed:
 
@@ -64,7 +66,7 @@ Download and copy the ping_monitor.py file to /home/pi/ping_monitor:
 
 Replace **path/to/ping_monitor.py** with the actual path on your PC (e.g. C:\Users\DJ0WH\Downloads\ping_monitor.py).
 
-# Part 4: Test the Script Manually
+## Part 4: Test the Script Manually
 
 Run the script once to confirm it works before turning it into a background service:
 
@@ -76,7 +78,7 @@ You should see:
 
 Press Ctrl+C to stop the manual test.
 
-# Part 5: Enable Auto-Start on Boot (systemd)
+## Part 5: Enable Auto-Start on Boot (systemd)
 
 Create the service file:
 
@@ -130,7 +132,7 @@ Confirm it is running without errors:
 
 If you see a GPIO permission error, run `sudo usermod -aG gpio pi` and reboot with `sudo reboot`.
 
-# Part 6: Wire External Hardware to BCM 17 or whichever GPIO you choose. 
+## Part 6: Wire External Hardware to BCM 17 or whichever GPIO you choose. 
 
 Before connecting any wires, shut down the Pi and unplug power:
 
@@ -143,7 +145,7 @@ Holding the Pi with the USB/Ethernet ports at the bottom and the 40-pin header a
 - Physical Pin 11 = BCM 17 (your signal output pin)
 - Physical Pin 9 (right above Pin 11) or Pin 6 = GND (Ground)
 
-# Part 7: Power Up and Verify End-to-End
+## Part 7: Power Up and Verify End-to-End
 
 Plug the USB-C power back in. The service will start automatically once Ethernet connects.
 
