@@ -60,7 +60,9 @@ You can also download and copy the config.txt file located in this repository.
 
 Download and copy the ping_monitor.py file to /home/pi/ping_monitor:
 
+`scp path/to/ping_monitor.py pi@pingmon.local:/home/pi/ping_monitor/`
 
+Replace **path/to/ping_monitor.py** with the actual path on your PC (e.g. C:\Users\DJ0WH\Downloads\ping_monitor.py).
 
 # Part 4: Test the Script Manually
 
