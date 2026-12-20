@@ -26,17 +26,17 @@ Plug in the USB-C power supply. Wait 60–90 seconds for the first boot to finis
 
 Open a terminal on your computer (Command Prompt/PowerShell on Windows, Terminal on Mac/Linux) and connect:
 
-'ssh pi@x.x.x.x'    (replace x.x.x.x with the Raspberry Pi's IP address or hostname).
+`ssh pi@x.x.x.x`    (replace x.x.x.x with the Raspberry Pi's IP address or hostname).
 Type yes when asked about the host fingerprint, then enter your password.
 
 # Part 3: Set Up the Project Files
 
 Update the system and ensure gpiozero is installed:
-'sudo apt update && sudo apt install -y python3-gpiozero nano'
+`sudo apt update && sudo apt install -y python3-gpiozero nano`
 
 Create a dedicated folder and move into it:
-'mkdir -p /home/pi/ping_monitor'
-'cd /home/pi/ping_monitor'
+`mkdir -p /home/pi/ping_monitor`
+`cd /home/pi/ping_monitor`
 
 Create config.txt:
 'nano config.txt'
